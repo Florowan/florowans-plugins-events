@@ -110,7 +110,7 @@ h2 { font-size: clamp(42px, 5.2vw, 72px); letter-spacing: -.06em; line-height: 1
 .plugin-download { display: flex; justify-content: space-between; gap: 10px; margin-top: 25px; padding-top: 17px; border-top: 1px solid #36383e; font-size: 13px; font-weight: 700; }
 .plugin-download:hover { color: #b8bbc2; }
 
-.events-section { padding: 0 0 130px; background: #090a0c; }
+.events-section { padding: 0 0 25px; background: #090a0c; }
 .event-panel { position: relative; min-height: 530px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 34px 41px 23px; border: 1px solid #3b3d43; background: radial-gradient(circle at 77% 55%, #2b2c31 0, #17181b 28%, #101113 70%); }
 .event-panel::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px); background-size: 60px 60px; opacity: .3; pointer-events: none; }
 .event-glow { position: absolute; top: 50%; right: 11%; transform: translateY(-50%); color: #fff; font-size: clamp(140px, 24vw, 320px); line-height: 1; text-shadow: 0 0 45px #ffffff9b, 0 0 130px #ffffff59; opacity: .76; }
@@ -121,6 +121,17 @@ h2 { font-size: clamp(42px, 5.2vw, 72px); letter-spacing: -.06em; line-height: 1
 .event-panel-body p { max-width: 490px; margin-bottom: 0; color: #b5b7bc; font-size: 16px; line-height: 1.7; }
 .event-panel-bottom { padding-top: 18px; border-top: 1px solid #66676c; color: #888b92; font-size: 9px; }
 .event-panel-bottom span:last-child { color: #fff; font-size: 19px; }
+
+.discord-section { padding: 0 0 130px; background: #090a0c; }
+.discord-panel { position: relative; min-height: 315px; display: flex; align-items: center; justify-content: space-between; gap: 48px; padding: 48px clamp(35px, 5vw, 68px); overflow: hidden; border: 1px solid #3b3d43; background: radial-gradient(circle at 88% 18%, #303136 0, transparent 33%), #141518; }
+.discord-panel::after { content: "✦"; position: absolute; right: 3%; top: -90px; color: #ffffff0a; font-size: 390px; line-height: 1; pointer-events: none; }
+.discord-copy, .discord-action { position: relative; z-index: 1; }
+.discord-copy { max-width: 640px; }
+.discord-copy h2 { margin: 15px 0 18px; font-size: clamp(42px, 5vw, 65px); }
+.discord-copy > p:last-child { max-width: 530px; margin: 0; color: #b5b7bc; font-size: 15px; line-height: 1.7; }
+.discord-action { flex: none; display: grid; gap: 14px; justify-items: center; }
+.discord-action .button { width: 220px; }
+.discord-action .micro-label { font-size: 9px; }
 
 .faq-section { padding: 15px 0 135px; background: #090a0c; }
 .faq-grid { display: grid; grid-template-columns: .75fr 1fr; gap: 9vw; }
@@ -184,11 +195,16 @@ h2 { font-size: clamp(42px, 5.2vw, 72px); letter-spacing: -.06em; line-height: 1
   .empty-state { min-height: 300px; padding: 35px 27px; gap: 22px; }
   .empty-mark { width: 72px; height: 72px; font-size: 40px; }
   .empty-index { display: none; }
-  .events-section { padding-bottom: 85px; }
+  .events-section { padding-bottom: 20px; }
   .event-panel { min-height: 460px; padding: 24px; }
   .event-glow { right: -1%; top: 32%; font-size: 180px; opacity: .2; }
   .event-panel-top .micro-label { display: none; }
   .event-panel-body { margin-block: 55px; }
+  .discord-section { padding-bottom: 85px; }
+  .discord-panel { display: block; min-height: 0; padding: 32px 27px; }
+  .discord-panel::after { right: -15%; top: -55px; font-size: 250px; }
+  .discord-action { justify-items: start; margin-top: 28px; }
+  .discord-action .button { width: min(100%, 240px); }
   .faq-section { padding: 0 0 90px; }
   .footer-top { flex-wrap: wrap; gap: 15px; padding-bottom: 55px; }
   .footer-star { font-size: 30px; }
