@@ -1,0 +1,14 @@
+{
+  "name": "florowans-members",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "DISCORD_CLIENT_ID": "1585424964369125507",
+    "DISCORD_GUILD_ID": "1283030823104282657"
+  }
+}

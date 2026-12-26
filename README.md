@@ -28,6 +28,10 @@ Upload the release `.jar` to GitHub Releases (or another trusted HTTPS download 
 
 The public catalog is empty until real plugins and files are supplied. Do not publish placeholder downloads. The website only accepts HTTPS links and inserts catalog text as plain text.
 
+## Member access (in development)
+
+The separate `member-portal/` project prepares Discord sign-in and current server-booster verification for Cloudflare Workers. It is not deployed or linked from the public website yet. Premium purchasing, release timing, and private plugin downloads still need to be configured before early access can be offered. See `member-portal/README.md` for the setup steps.
+
 ## Checks
 
 Run `node --check app.js` and validate `plugins.json` after updates. The site does not require `npm install`.
