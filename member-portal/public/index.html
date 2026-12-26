@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <meta name="robots" content="noindex" />
+    <title>Members · Florowans Plugins & Events</title>
+    <link rel="icon" type="image/png" href="./florowans-logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header">
+      <a class="brand" href="https://florowan.github.io/florowans-plugins-events/" aria-label="Florowans Plugins & Events website">
+        <img src="./florowans-logo.png" width="42" height="42" alt="" />
+        <span><strong>FLOROWANS</strong><small>MEMBER ACCESS</small></span>
+      </a>
+      <a class="back-link" href="https://florowan.github.io/florowans-plugins-events/">Back to website ↗</a>
+    </header>
+
+    <main id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">✦ &nbsp; FLOROWANS MEMBERS</p>
+        <h1 id="page-title">Your place in the<br /><span>release line.</span></h1>
+        <p>Connect your Discord account to check your server-boost status. Future plugin releases will follow a clear order: Premium first, boosters next, then everyone.</p>
+      </section>
+
+      <section class="account-panel" aria-labelledby="account-title">
+        <div class="panel-heading"><p class="eyebrow">✧ &nbsp; YOUR ACCOUNT</p><h2 id="account-title">Discord connection</h2></div>
+        <p id="account-message" class="account-message" role="status">Checking your account…</p>
+        <div id="account-details" class="account-details" hidden>
+          <div><span class="detail-label">SIGNED IN AS</span><strong id="account-name"></strong></div>
+          <div><span class="detail-label">SERVER STATUS</span><strong id="account-member"></strong></div>
+          <div><span class="detail-label">ACCESS TIER</span><strong id="account-tier"></strong></div>
+        </div>
+        <div class="account-actions">
+          <a id="sign-in" class="button primary" href="/api/auth/start" hidden>Continue with Discord <span aria-hidden="true">↗</span></a>
+          <button id="sign-out" class="button secondary" type="button" hidden>Sign out</button>
+        </div>
+      </section>
+
+      <section class="tiers" aria-labelledby="tiers-title">
+        <div class="section-heading"><p class="eyebrow">✧ &nbsp; RELEASE PRIORITY</p><h2 id="tiers-title">Three paths. One community.</h2><p>Exact early-access timing will be announced before the first release.</p></div>
+        <div class="tier-grid">
+          <article class="tier-card"><span class="tier-number">01 / FIRST</span><h3>Premium</h3><p>Premium members will get the earliest access once purchasing is available.</p><span class="tier-status">PURCHASING COMING LATER</span></article>
+          <article class="tier-card"><span class="tier-number">02 / NEXT</span><h3>Server boosters</h3><p>Active boosters of the Florowans Discord server will get access after Premium.</p><span class="tier-status">VERIFIED THROUGH DISCORD</span></article>
+          <article class="tier-card"><span class="tier-number">03 / PUBLIC</span><h3>Everyone</h3><p>Plugins will become publicly available after the early-access periods end.</p><span class="tier-status">OPEN TO ALL</span></article>
+        </div>
+        <p class="release-note">There are no plugins to download yet. No purchases are available on this page.</p>
+      </section>
+
+      <section id="admin-panel" class="admin-panel" aria-labelledby="admin-title" hidden>
+        <div class="section-heading"><p class="eyebrow">✧ &nbsp; SERVER OWNER</p><h2 id="admin-title">Current boosters</h2><p>This private list reads current booster status from Discord. It may take multiple pages to cover a large server.</p></div>
+        <p id="admin-message" class="account-message" role="status"></p>
+        <ul id="booster-list" class="booster-list"></ul>
+        <button id="load-boosters" class="button secondary" type="button">Load boosters</button>
+      </section>
+    </main>
+
+    <footer><span>✦ &nbsp; FLOROWANS PLUGINS & EVENTS</span><a href="https://discord.gg/3XK4FQRGJN" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a></footer>
+  </body>
+</html>
